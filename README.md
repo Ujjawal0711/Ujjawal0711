@@ -26,6 +26,10 @@ An LLM reads a pasted bank SMS or an uploaded bill photo and extracts the transa
 
 My DSA practice log in Python, filed by NeetCode 150 topic. Each solution opens with the approach and its time and space complexity.
 
+## Open source
+
+- **QGIS**: rewrote the Training Manual's explanation of symbol levels. It said they change the order symbol layers are drawn in; they actually draw each level across all features before the next one. ([#11463](https://github.com/qgis/QGIS-Documentation/pull/11463), in review)
+
 ## Stack
 
 - Languages: Python, C, SQL, TypeScript
