@@ -12,7 +12,7 @@ B.Tech Computer Science student at Manipal University Jaipur. I build machine le
 ## Open source
 
 - **Misago**: removed a leftover search module ([#2248](https://github.com/rafalp/Misago/pull/2248), merged)
-- **Aletheore**: security scan now includes dev packages ([#2052](https://github.com/Aletheore/Aletheore/pull/2052), in review)
+- **Aletheore**: security scan now includes dev packages ([#2052](https://github.com/Aletheore/Aletheore/pull/2052), merged)
 - **Akkudoktor-EOS**: blank prices no longer break energy planning ([#1832](https://github.com/Akkudoktor-EOS/EOS/pull/1832), in review)
 - **ha-bambulab**: fixed Panda accessories not showing up ([#2559](https://github.com/greghesp/ha-bambulab/pull/2559), in review)
 - **QGIS**: corrected the symbol levels explanation in the manual ([#11463](https://github.com/qgis/QGIS-Documentation/pull/11463), in review)
