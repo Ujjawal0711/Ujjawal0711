@@ -28,6 +28,7 @@ My DSA practice log in Python, filed by NeetCode 150 topic. Each solution opens 
 
 ## Open source
 
+- **Misago** (forum software built with Django): deleted a user search module left over from an older search system, after checking that nothing still used it and running the full test suite. ([#2248](https://github.com/rafalp/Misago/pull/2248), merged)
 - **QGIS**: rewrote the Training Manual's explanation of symbol levels. It said they change the order symbol layers are drawn in; they actually draw each level across all features before the next one. ([#11463](https://github.com/qgis/QGIS-Documentation/pull/11463), in review)
 
 ## Stack
