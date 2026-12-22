@@ -30,6 +30,7 @@ My DSA practice log in Python, filed by NeetCode 150 topic. Each solution opens 
 
 - **Misago** (forum software built with Django): deleted a user search module left over from an older search system, after checking that nothing still used it and running the full test suite. ([#2248](https://github.com/rafalp/Misago/pull/2248), merged)
 - **Aletheore** (code security scanner in Python): made its vulnerability check read the `[dependency-groups]` table in `pyproject.toml`, where `uv add --dev` puts dev packages. It used to skip them. ([#2052](https://github.com/Aletheore/Aletheore/pull/2052), in review)
+- **ha-bambulab** (Home Assistant integration for Bambu Lab 3D printers): fixed Panda accessories never showing up, because their setup still called a function that had been removed. ([#2559](https://github.com/greghesp/ha-bambulab/pull/2559), in review)
 - **QGIS**: rewrote the Training Manual's explanation of symbol levels. It said they change the order symbol layers are drawn in; they actually draw each level across all features before the next one. ([#11463](https://github.com/qgis/QGIS-Documentation/pull/11463), in review)
 
 ## Stack
