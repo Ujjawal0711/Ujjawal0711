@@ -24,6 +24,8 @@ In review:
 - **Akkudoktor-EOS**: blank prices no longer break energy planning ([#1832](https://github.com/Akkudoktor-EOS/EOS/pull/1832))
 - **QGIS**: corrected the symbol levels explanation in the manual ([#11463](https://github.com/qgis/QGIS-Documentation/pull/11463))
 
+[See all my merged pull requests](https://github.com/search?q=author%3AUjjawal0711+is%3Apr+is%3Amerged&type=pullrequests)
+
 ## Stack
 
 - Languages: Python, C, SQL, TypeScript
