@@ -14,15 +14,15 @@ B.Tech Computer Science student at Manipal University Jaipur. I build machine le
 Merged:
 
 - **sqlfluff**: a SQL lint rule no longer miscounts columns when a query uses `SELECT * EXCEPT` ([#9619](https://github.com/sqlfluff/sqlfluff/pull/9619))
+- **Akkudoktor-EOS**: blank prices no longer break energy planning ([#1832](https://github.com/Akkudoktor-EOS/EOS/pull/1832))
 - **ha-bambulab**: fixed Panda accessories not showing up ([#2559](https://github.com/greghesp/ha-bambulab/pull/2559))
 - **PlantCV**: wrote the built-in help for five core data classes ([#2178](https://github.com/danforthcenter/plantcv/pull/2178))
 - **Aletheore**: security scan now includes dev packages ([#2052](https://github.com/Aletheore/Aletheore/pull/2052))
-- **Misago**: removed a leftover search module ([#2248](https://github.com/rafalp/Misago/pull/2248))
 
 In review:
 
-- **Akkudoktor-EOS**: blank prices no longer break energy planning ([#1832](https://github.com/Akkudoktor-EOS/EOS/pull/1832))
-- **QGIS**: corrected the symbol levels explanation in the manual ([#11463](https://github.com/qgis/QGIS-Documentation/pull/11463))
+- **Qiskit**: `Kraus` now rejects operator lists of different lengths ([#17897](https://github.com/Qiskit/qiskit/pull/17897))
+- **parlant**: tool results are read whole, however the network splits them ([#929](https://github.com/emcie-co/parlant/pull/929))
 
 [See all my merged pull requests](https://github.com/search?q=author%3AUjjawal0711+is%3Apr+is%3Amerged+-user%3AUjjawal0711&type=pullrequests)
 
