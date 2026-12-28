@@ -19,11 +19,6 @@ Merged:
 - **PlantCV**: wrote the built-in help for five core data classes ([#2178](https://github.com/danforthcenter/plantcv/pull/2178))
 - **Aletheore**: security scan now includes dev packages ([#2052](https://github.com/Aletheore/Aletheore/pull/2052))
 
-In review:
-
-- **Qiskit**: `Kraus` now rejects operator lists of different lengths ([#17897](https://github.com/Qiskit/qiskit/pull/17897))
-- **parlant**: tool results are read whole, however the network splits them ([#929](https://github.com/emcie-co/parlant/pull/929))
-
 [See all my merged pull requests](https://github.com/search?q=author%3AUjjawal0711+is%3Apr+is%3Amerged+-user%3AUjjawal0711&type=pullrequests)
 
 ## Stack
