@@ -19,6 +19,10 @@ Merged:
 - **PlantCV**: wrote the built-in help for five core data classes ([#2178](https://github.com/danforthcenter/plantcv/pull/2178))
 - **Aletheore**: security scan now includes dev packages ([#2052](https://github.com/Aletheore/Aletheore/pull/2052))
 
+In review:
+
+- **NVIDIA NeMo Data Designer**: large IDs no longer get rounded when a column has blanks ([#1242](https://github.com/NVIDIA-NeMo/DataDesigner/pull/1242))
+
 [See all my merged pull requests](https://github.com/search?q=author%3AUjjawal0711+is%3Apr+is%3Amerged+-user%3AUjjawal0711&type=pullrequests)
 
 ## Stack
