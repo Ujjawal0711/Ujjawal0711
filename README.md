@@ -16,10 +16,10 @@ Pull requests I've contributed:
 
 - **NVIDIA NeMo Data Designer**: large IDs no longer get rounded when a column has blanks ([#1242](https://github.com/NVIDIA-NeMo/DataDesigner/pull/1242), in review)
 - **sqlfluff**: a SQL lint rule no longer miscounts columns when a query uses `SELECT * EXCEPT` ([#9619](https://github.com/sqlfluff/sqlfluff/pull/9619))
+- **claude-trading-skills**: a badly formatted date now gives a clear error instead of a crash ([#1358](https://github.com/tradermonty/claude-trading-skills/pull/1358))
+- **local-deep-research**: added tests for how the download queue retries after a failure ([#12344](https://github.com/LearningCircuit/local-deep-research/pull/12344))
 - **Akkudoktor-EOS**: blank prices no longer break energy planning ([#1832](https://github.com/Akkudoktor-EOS/EOS/pull/1832))
 - **ha-bambulab**: fixed Panda accessories not showing up ([#2559](https://github.com/greghesp/ha-bambulab/pull/2559))
-- **PlantCV**: wrote the built-in help for five core data classes ([#2178](https://github.com/danforthcenter/plantcv/pull/2178))
-- **Aletheore**: security scan now includes dev packages ([#2052](https://github.com/Aletheore/Aletheore/pull/2052))
 
 [See all my merged pull requests](https://github.com/search?q=author%3AUjjawal0711+is%3Apr+is%3Amerged+-user%3AUjjawal0711&type=pullrequests)
 
