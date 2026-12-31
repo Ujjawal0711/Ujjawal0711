@@ -1,6 +1,6 @@
 # Ujjawal Chaudhary
 
-B.Tech Computer Science student at Manipal University Jaipur. I build machine learning systems in Python and PyTorch, mostly computer vision, along with the services and tooling that run them. I'm looking for Python software engineering and AI/ML roles.
+B.Tech Computer Science student at Manipal University Jaipur. I build backend tools and machine learning systems in Java, Python and TypeScript. I'm looking for software engineering internships.
 
 ## Projects
 
@@ -14,7 +14,7 @@ B.Tech Computer Science student at Manipal University Jaipur. I build machine le
 
 Pull requests I've contributed:
 
-- **NVIDIA NeMo Data Designer**: large IDs no longer get rounded when a column has blanks ([#1242](https://github.com/NVIDIA-NeMo/DataDesigner/pull/1242))
+- **NVIDIA NeMo Data Designer**: large IDs no longer get rounded when a column has blanks ([#1242](https://github.com/NVIDIA-NeMo/DataDesigner/pull/1242), in review)
 - **sqlfluff**: a SQL lint rule no longer miscounts columns when a query uses `SELECT * EXCEPT` ([#9619](https://github.com/sqlfluff/sqlfluff/pull/9619))
 - **Akkudoktor-EOS**: blank prices no longer break energy planning ([#1832](https://github.com/Akkudoktor-EOS/EOS/pull/1832))
 - **ha-bambulab**: fixed Panda accessories not showing up ([#2559](https://github.com/greghesp/ha-bambulab/pull/2559))
@@ -25,9 +25,9 @@ Pull requests I've contributed:
 
 ## Stack
 
-- Languages: Python, C, SQL, TypeScript
+- Languages: Java, Python, C, SQL, TypeScript
 - ML: PyTorch, torchvision, NumPy, Gradio, Hugging Face Spaces
-- Backend: FastAPI, Flask, Pydantic, SQLAlchemy, MongoDB, Express
+- Backend: FastAPI, Flask, Pydantic, SQLAlchemy, PostgreSQL, Redis, MongoDB, Express
 - Tools: Docker, Git
 
 ## Contact
