@@ -4,6 +4,7 @@ B.Tech Computer Science student at Manipal University Jaipur. I build machine le
 
 ## Projects
 
+- **[diedhere](https://github.com/Ujjawal0711/diedhere)**: crashes a backend right after each database commit, queue write and API call, and shows what would break. It reproduced nine known bugs in nine open-source projects, including Gitea and Memos. Java, with no dependencies.
 - **[KLA image restoration](https://github.com/Ujjawal0711/KLA-Image-restoration)**: sharpens and denoises chip inspection images. I trained the 34.4M-parameter model on a laptop GPU; it beats the best classical baseline by 3.9 dB. [Live demo](https://huggingface.co/spaces/Ujjawal0711/kla-image-restoration)
 - **[AquaSense](https://github.com/Ujjawal0711/AquaSense)**: identifies 639 fish species from a photo, using a ConvNeXt model behind a Flask API. Adapted from Fishial.ai's open-source model.
 - **[email-triage-env](https://github.com/Ujjawal0711/email-triage-env)**: a reinforcement learning environment for sorting support emails in English and Hinglish. Built for the Meta × Scaler PyTorch Hackathon.
